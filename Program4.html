@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+
+<head>
+    <title>Registration Form | vtucode</title>
+    </head>
+
+<body>
+    
+        <h2>Registration Form</h2>
+        <form action="#" method="post">
+<table>
+<tr>
+<td><label for="name">Name:</label></td>
+<td><input type="text" id="name" name="name" placeholder="Enter your fullname" required></td>
+</tr>
+<tr>
+<td><label for="email">Email:</label></td>
+<td><input type="email" id="email" name="email" placeholder="Enter your email address" required></td>
+</tr>
+<tr>
+<td><label for="password">Password:</label></td>
+<td><input type="password" id="password" name="password" placeholder="Create a password" required></td>
+</tr>
+
+<tr>
+<td><label for="country">Country:</label></td>
+<td>
+<select id="country" name="country" required>
+<option value="">--Select Country--</option>
+<option value="India">India</option>
+<option value="USA">USA</option>
+<option value="UK">UK</option>
+</select>
+</td>
+</tr>
+<tr>
+<td><label>Hobbies:</label></td>
+<td>
+<input type="checkbox" id="reading" name="hobbies" value="Reading">
+<label for="reading">Reading</label>
+<inputtype="checkbox" id="sports" name="hobbies" value="Sports">
+<label for="sports">Sports</label>
+<input type="checkbox" id="music" name="hobbies" value="Music">
+<label for="music">Music</label>
+</td>
+</tr>
+ <tr>
+    <td colspan="2" style="text-align:center;">
+         <input type="submit" value="Register">
+         <input type="reset" value="Clear">
+    </td>
+ </tr>
+</table>
+</form>
+</body>
+
+
+
+<style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;   //light grayish-blue
+           
+        }
+
+         h2 {
+            text-align: center;
+            color: #333;                 //gray shade
+            font-size: 18px;
+        }
+
+        
+ label {
+            font-size: 18px;
+            color: #555;   //dark grey
+        }
+     table {
+            margin: auto;
+            background-color: #ffffff;   //white
+            border: 2px solid #2c3e50;       
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 2px 2px 10px #888;      
+            width:50%;
+           }
+ td {
+            padding: 10px;
+            font-size: 16px;
+            color: #333333;             
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+       
+        select,
+        textarea {
+              width:100%;
+            padding: 10px;
+            border: 1px solid #ccc;        
+            border-radius: 4px;
+            font-size: 14px;
+
+        }
+      input[type="radio"],
+      input[type="checkbox"] {
+       margin-right: 10px;
+       }
+       
+        input[type="submit"], input[type="reset"] 
+      {
+            padding: 10px;
+            border: 1px solid: #ccc;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 16px;
+            flex: 1;
+           justify-content: center;
+        }
+
+       
+
+        input[type="submit"]:hover {
+            background-color: #4CAF50; 
+            color: white;
+cursor: pointer;
+        }
+ input[type="reset"] {
+            background-color: #e74c3c;          
+   
+        }
+ input[type="reset"]:hover {
+            background-color: #c0392b;          
+        }
+
+       
+       
+    </style>
+</html>
